@@ -1,0 +1,93 @@
+@font-face {
+    font-family: h1;
+    src: url(Blenda\ Script.otf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 80%;
+    width: 100%;
+    font-family: Helvetica;
+
+    
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    
+}
+
+#main h1{
+    text-align: center;
+    justify-content: center;
+    margin-top: 20px;
+    font-weight: 400;
+    font-size: 50px;
+    color: rgb(3, 3, 3);
+    font-family: h1;
+}
+
+#top5{
+    background-color: rgb(253, 254, 255);
+    padding: 15px;
+    display: flex;
+    gap: 40px;
+    margin: 40px;
+    /* justify-content: center; */
+    flex-wrap: wrap;
+}
+
+.cards {
+    height: 300px;
+    width: 250px;
+    background-color: rgb(229, 225, 224);
+    border-radius: 20px;
+    box-shadow: 5px 10px 25px rgba(3, 3, 3, 0.378);
+    color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 20px;
+
+}
+
+.cards img {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.cards p {
+    font-size: 16px;
+    text-align: center;
+    font-weight: 300;
+}
+
+.cards h2 {
+    font-size: 26px;
+    font-weight: 500;
+}
+
+.cards button {
+    color: white;
+    border: 2px solid lightblue;
+    padding: 10px 30px;
+    border-radius: 50px;
+    background-color: rgb(60, 90, 182);
+    cursor: pointer;
+    border: none;
+  
+}
+
+.cards button:hover{
+    background-color: rgb(2, 5, 11);
+}
+
